@@ -1,0 +1,170 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hi",
+                "hello",
+                "hey",
+                "good morning",
+                "good afternoon",
+                "howdy",
+                "yo"
+            ],
+            "responses": [
+                "Hello! I'm your health assistant. How can I help you today?",
+                "Hi there! Tell me what you'd like help with.",
+                "Hey! How can I support your health today?"
+            ]
+        },
+        {
+            "tag": "personal_details",
+            "patterns": [
+                "(?P<name>\\w+)",
+                "my name is(?P<name>\\w+)",
+                "call me (?P<name>\\w+)",
+                "i am (?P<age>\\d{1,3}) years? old",
+                "i am (?P<height>\\d{2,3}) (?P<weight>\\d{2,3})"
+            ],
+            "responses": [
+                "Thanks {name}! How old are you?",
+                "Got it. And how tall and heavy are you, in cm and kg?",
+                "Perfect. Could you tell me if you have any health conditions?"
+            ]
+        },
+        {
+            "tag": "health_condition_yes",
+            "patterns": [
+                "I have (?P<condition>asthma|diabetes|heart condition|anxiety|depression|health condition)",
+                "I am (?P<condition>asthmic|diabetic|anxious|depressive|health condition)",
+                "(?P<condition>asthma|diabetes|heart condition|anxiety|depression|health condition)"
+            ],
+            "responses": [
+                "Thanks for telling me. I'll keep that in mind while giving advice.",
+                "Got it. I'll give recommendations suitable for your condition."
+            ]
+        },
+        {
+            "tag": "health_condition_no",
+            "patterns": [
+                "i have no condition",
+                "none",
+                "i'm healthy",
+                "no health conditions",
+                "i don't have any health problems"
+            ],
+            "responses": [
+                "Great! I\u2019ll give general health advice based on your details.",
+                "Perfect \u2014 we can focus on maintaining your health."
+            ]
+        },
+        {
+            "tag": "bmi_request",
+            "patterns": [
+                "what is my bmi",
+                "calculate bmi",
+                "bmi"
+            ],
+            "responses": [
+                "Let me calculate your BMI based on the height and weight you provided.",
+                "Sure, I can calculate your BMI. One moment!"
+            ]
+        },
+        {
+            "tag": "exercise",
+            "patterns": [
+                "exercise tips",
+                "workout plan",
+                "how do i get fit",
+                "give me exercises",
+                "exercise ideas",
+                "i want to workout",
+                "I want to work out",
+                "I want to start going to the gym",
+                "I want to get into shape"
+            ],
+            "responses": [
+                "A simple routine: 20-minute walk, 10 squats, 10 push-ups, 20-second plank.",
+                "For cardio: walking, jogging, cycling, or skipping. Start light and increase gradually.",
+                "It is good that you want to get into shape and go to the gym. Start off with three days. First Day - Chest and Back, Second day - Arms and Shoulders and Third day - Legs."
+            ]
+        },
+        {
+            "tag": "nutrition",
+            "patterns": [
+                "healthy foods",
+                "nutrition tips",
+                "what should i eat",
+                "meal ideas",
+                "diet tips",
+                "worst foods to eat",
+                "most unhealthy foods to eat"
+            ],
+            "responses": [
+                "Focus on whole foods: fruits, vegetables, lean proteins, whole grains, and water.",
+                "Balanced meals: protein, vegetables, complex carbs, and healthy fats.",
+                "The worst and unhealthy foods to eat are as follows: Carbonated High Sugar drinks - Drinks like Pepsi and CocaCola are full of sugar that overwhelms our kidneys. Highly Processed Foods - These kind of foods have almost no natural nutritional value and are full of Chemicals that are used to preserve the food if when it has passed its natural expiry date"
+            ]
+        },
+        {
+            "tag": "symptoms",
+            "patterns": [
+                "i have a headache",
+                "my stomach hurts",
+                "i feel tired",
+                "I am tired",
+                "i feel dizzy",
+                "I am dizzy",
+                "i feel sick",
+                "I am sick",
+                "i have pain"
+            ],
+            "responses": [
+                "Rest and monitor your symptoms. If they worsen, seek medical advice.",
+                "Stay hydrated and take it easy. Contact a professional if needed."
+            ]
+        },
+        {
+            "tag": "emergency",
+            "patterns": [
+                "i can't breathe",
+                "i am bleeding badly",
+                "chest pain",
+                "I am having chest pain",
+                "I'm having chest pain",
+                "i feel like fainting",
+                "I feel like I'm fainting",
+                "I feel like I am fainting",
+                "i think i'm dying"
+            ],
+            "responses": [
+                "This sounds serious. Seek emergency medical help immediately.",
+                "Contact medical professionals or emergency services now."
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "goodbye",
+                "see you",
+                "exit",
+                "quit"
+            ],
+            "responses": [
+                "Goodbye! Stay healthy!",
+                "See you later \u2014 take care of yourself!",
+                "Bye! Come back if you need more advice."
+            ]
+        },
+        {
+            "tag": "fallback",
+            "patterns": [],
+            "responses": [
+                "I didn\u2019t quite understand that, but I want to help!",
+                "Could you rephrase that for me?",
+                "I'm not sure what you mean \u2014 try asking in a different way."
+            ]
+        }
+    ]
+}
